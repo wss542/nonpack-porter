@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nonpack-porter"
+version = "1.0.0"
+description = "把 Minecraft 1.21+ 的数据包/资源包降级成 1.20.1 可用的形式"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "nonpack-porter contributors" }]
+keywords = ["minecraft", "datapack", "resourcepack", "downgrade", "1.20.1"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+]
+
+[project.urls]
+Homepage = "https://github.com/wss542/nonpack-porter"
+Source = "https://github.com/wss542/nonpack-porter"
+Issues = "https://github.com/wss542/nonpack-porter/issues"
+
+[project.scripts]
+nonpack-porter = "nonpack_porter.cli:main"
+
+[tool.setuptools]
+packages = ["nonpack_porter"]
+
+[tool.setuptools.package-data]
+nonpack_porter = ["data/*.json"]
