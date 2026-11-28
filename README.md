@@ -21,9 +21,16 @@
 
 ## 安装
 
+从 [Releases](../../releases) 下载 `nonpack_porter-1.0.0-py3-none-any.whl` 再装：
+
 ```bash
-pip install nonpack-porter
-# 或者直接从源码用，不需要安装：
+pip install nonpack_porter-1.0.0-py3-none-any.whl
+nonpack-porter --version
+```
+
+不想装也能直接用源码（仓库根目录执行）：
+
+```bash
 python -m nonpack_porter --help
 ```
 
